@@ -1,4 +1,10 @@
-## Hi there 👋
+### Hi, I'm Dees Verweij 👋
+
+I'm a digital designer, operations specialist, and web developer with a background in customer support, billing administration, and digital product operations.
+
+- 🌐 **Portfolio:** [3-dees.com](https://3-dees.com)
+- 💻 **Recent web projects:** Custom portfolio and web design projects built with modern frontend tools, Supabase, and JS (`3-dees.com`, `isayafilippo.com`)
+- 🤝 **Focus:** Bridging the gap between technical teams and users through clear communication, structured workflows, and attention to detail.
 
 <!--
 **3-dees/3-dees** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
